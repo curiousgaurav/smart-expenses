@@ -1,0 +1,88 @@
+/* Background */
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2563eb, #4f46e5, #7c3aed);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Card */
+.signup-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+}
+
+/* Title */
+.signup-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+/* Form spacing */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Inputs */
+.signup-input {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #333;
+  outline: none;
+  transition: box-shadow 0.3s ease;
+}
+
+.signup-input:focus {
+  box-shadow: 0 0 8px rgba(124, 58, 237, 0.6);
+}
+
+/* Button */
+.signup-button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(to right, #a855f7, #6366f1);
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(99, 102, 241, 0.4);
+  transition: all 0.3s ease;
+}
+
+.signup-button:hover {
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Text below */
+.signup-text {
+  margin-top: 1.2rem;
+  font-size: 0.9rem;
+  color: #f0f0f0;
+}
+
+/* Link */
+.signup-link {
+  color: #facc15;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
